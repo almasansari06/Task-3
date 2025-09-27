@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3: Introduction to JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>JavaScript Interactivity Demo</h1>
+
+  <div class="dropdown">
+    <button id="dropdownBtn">Dropdown Menu</button>
+    <div id="dropdownContent" class="dropdown-content">
+      <a href="#">Option 1</a>
+      <a href="#">Option 2</a>
+      <a href="#">Option 3</a>
+    </div>
+  </div>
+
+  <br><br>
+
+  <button id="openModal">Open Modal</button>
+  <div id="myModal" class="modal">
+    <div class="modal-content">
+      <h2>Hello!</h2>
+      <p>This is a modal popup.</p>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <form id="myForm">
+    <h3>Signup Form</h3>
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="email" id="email" placeholder="Enter your email">
+    <button type="submit">Submit</button>
+    <p class="error" id="errorMsg"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
